@@ -1,0 +1,14 @@
+tensorflow==2.19.0
+tf-keras==2.19.0
+pyarrow==17.0.0
+langchain-openai
+langchain-community
+langgraph
+openai-agents
+agents
+pypdf
+sentence_transformers
+qdrant_client
+langsmith
+streamlit
+pytest
